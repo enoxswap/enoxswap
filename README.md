@@ -12,8 +12,9 @@ One tap, one transaction, the best route across the top DEXes.
 <br/>
 
 [![Website](https://img.shields.io/badge/Launch_App-enoxswap.com-F5822A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://enoxswap.com)
+[![Docs](https://img.shields.io/badge/Read-Docs-14142B?style=for-the-badge&logo=gitbook&logoColor=white)](https://docs.enoxswap.com/)
 [![X](https://img.shields.io/badge/Follow-@enoxswap-14142B?style=for-the-badge&logo=x&logoColor=white)](https://x.com/enoxswap)
-[![Token List](https://img.shields.io/badge/List_Your_Token-swaptokens-FDF1E3?style=for-the-badge&logo=github&logoColor=14142B)](https://github.com/enoxswap/swaptokens)
+[![Token List](https://img.shields.io/badge/List_Your_Token-listing.enoxswap.com-FDF1E3?style=for-the-badge&logoColor=14142B)](https://listing.enoxswap.com/)
 
 <br/>
 
@@ -55,6 +56,7 @@ No custody. No account. No sign-up. You connect your own wallet and sign every t
 | 🛡️ | [**Token checker**](https://enoxswap.com/rug-checker) | Honeypot, tax and rug-pull signals for any token contract, powered by GoPlus data. |
 | 🪙 | [**Token explorer**](https://enoxswap.com/tokens) | Browse and import tokens supported on each chain. |
 | 🤝 | [**Referrals**](https://enoxswap.com/referrals) | Earn **50% of the protocol fee** on swaps made by people you invite. |
+| 📖 | [**Docs**](https://docs.enoxswap.com/) | Guides and reference for swapping, the Pay button, the embed widget and referrals. |
 
 ## How it works
 
@@ -86,6 +88,10 @@ The **EnoxSwap Pay** button lets a merchant or creator receive a fixed token (fo
 
 Tokens in the community list appear in the picker for **every** EnoxSwap user.
 
+**The easy way:** submit your token at [**listing.enoxswap.com**](https://listing.enoxswap.com/). No fork and no pull request needed.
+
+**Prefer GitHub?**
+
 1. Fork [**enoxswap/swaptokens**](https://github.com/enoxswap/swaptokens)
 2. Add your token to `token.json`
 3. Open a pull request. An automated check validates the address, decimals and logo.
@@ -114,7 +120,7 @@ Found a vulnerability? Please report it privately through [@enoxswap on X](https
 
 ## Links
 
-[Website](https://enoxswap.com) · [Swap](https://enoxswap.com/swap) · [FAQ](https://enoxswap.com/faq) · [X](https://x.com/enoxswap) · [Token list](https://github.com/enoxswap/swaptokens)
+[Website](https://enoxswap.com) · [Swap](https://enoxswap.com/swap) · [FAQ](https://enoxswap.com/faq) · [Docs](https://docs.enoxswap.com/) · [List your token](https://listing.enoxswap.com/) · [X](https://x.com/enoxswap) · [Token list repo](https://github.com/enoxswap/swaptokens)
 
 <div align="center">
 
