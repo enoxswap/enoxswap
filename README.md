@@ -55,7 +55,7 @@ No custody. No account. No sign-up. You connect your own wallet and sign every t
 | 🧩 | [**Embed widget**](https://enoxswap.com/embed) | Add a branded swap widget to any website with a single iframe. |
 | 🛡️ | [**Token checker**](https://enoxswap.com/rug-checker) | Honeypot, tax and rug-pull signals for any token contract, powered by GoPlus data. |
 | 🪙 | [**Token explorer**](https://enoxswap.com/tokens) | Browse and import tokens supported on each chain. |
-| 🤝 | [**Referrals**](https://enoxswap.com/referrals) | Earn **50% of the protocol fee** on swaps made by people you invite. |
+| 🤝 | [**Referrals**](https://enoxswap.com/referrals) | Earn **20% of the protocol fee** on swaps made by people you invite. |
 | 📖 | [**Docs**](https://docs.enoxswap.com/) | Guides and reference for swapping, the Pay button, the embed widget and referrals. |
 
 ## How it works
